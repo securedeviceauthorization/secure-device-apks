@@ -1,4 +1,8 @@
 {
+  "whatsapp": {
+    "number": "923001234567",
+    "message": "Hello, I need support."
+  },
   "apps": [
     {
       "id": "catb",
@@ -7,7 +11,7 @@
       "version": "1.3",
       "description": "Catb Android Application",
       "apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/v1.0/Catb.apk"
-    }, 
+    },
     {
       "id": "MDM LAUNCHER",
       "name": "MDM LAUNCHER",
