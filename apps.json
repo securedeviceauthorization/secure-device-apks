@@ -1,32 +1,28 @@
 {
-  "whatsapp": {
-    "number": "923001234567",
-    "message": "Hello, I need support."
-  },
-  "apps": [
-    {
-      "id": "catb",
-      "name": "Catb",
-      "packageName": "com.aksa.catb.wrapper",
-      "version": "1.3",
-      "description": "Catb Android Application",
-      "apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/v1.0/Catb.apk"
-    },
-    {
-      "id": "MDM LAUNCHER",
-      "name": "MDM LAUNCHER",
-      "packageName": "com.hyf.mdmlauncher",
-      "version": "1.3",
-      "description": "MDM LAUNCHER",
-      "apkUrl": "https://github.com/securedeviceauthorization/secure-device-apks/releases/download/V1.6/hmis.3.5.New.apk"
-    },
-    {
-      "id": "Updater app",
-      "name": "Updater",
-      "packageName": "com.android.updater",
-      "version": "1.5",
-      "description": "Aksa Prepaid fs Android Application",
-      "apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/V1.5/updater.apk"
-    }
-  ]
+"apps": [
+{
+"id": "catb",
+"name": "Catb",
+"packageName": "com.aksa.catb.wrapper",
+"version": "1.3",
+"description": "Catb Android Application",
+"apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/v1.0/Catb.apk"
+},
+{
+"id": "MDM LAUNCHER",
+"name": "MDM LAUNCHER",
+"packageName": "com.hyf.mdmlauncher",
+"version": "1.3",
+"description": "MDM LAUNCHER",
+"apkUrl": "https://github.com/securedeviceauthorization/secure-device-apks/releases/download/V1.6/hmis.3.5.New.apk"
+},
+{
+"id": "Updater app",
+"name": "Updater",
+"packageName": "com.android.updater",
+"version": "1.5",
+"description": "Aksa Prepaid fs Android Application",
+"apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/V1.5/updater.apk"
+}
+]
 }
